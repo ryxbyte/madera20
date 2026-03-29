@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madrera | مواقع احترافية للمطاعم والشركات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: #0b0f1a;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #0b0f1a, #020617);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero span {
+  color: #22c55e;
+}
+
+.hero p {
+  color: #94a3b8;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #111827;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.price {
+  color: #22c55e;
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.badge {
+  background: #22c55e;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.portfolio img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.cta {
+  text-align: center;
+  background: #020617;
+  padding: 80px 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: black;
+  color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>نصمم مواقع <span>تجلب لك عملاء</span> وليس مجرد شكل</h1>
+  <p>مواقع احترافية للمطاعم والشركات تساعدك على زيادة المبيعات خلال أيام</p>
+  <a href="https://wa.me/962XXXXXXXXX" class="btn">اطلب موقعك الآن</a>
+</div>
+
+<!-- SERVICES -->
+<div class="section container">
+  <h2 class="title">خدماتنا</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>مواقع مطاعم</h3>
+      <p>منيو إلكتروني + عرض الأطباق + طلب عبر واتساب</p>
+    </div>
+    <div class="card">
+      <h3>مواقع شركات</h3>
+      <p>تعريف بالخدمات + جذب عملاء + مظهر احترافي</p>
+    </div>
+    <div class="card">
+      <h3>تسويق رقمي</h3>
+      <p>إدارة سوشال ميديا وزيادة الوصول والعملاء</p>
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="section container">
+  <h2 class="title">أعمالنا</h2>
+  <div class="cards portfolio">
+    <div class="card"><img src="https://images.unsplash.com/photo-1555992336-03a23c3aef44"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1541542684-4a6c6b1a5d8e"></div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="section container">
+  <h2 class="title">الأسعار</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>أساسية</h3>
+      <p>صفحة واحدة</p>
+      <div class="price">99 دينار</div>
+    </div>
+    <div class="card">
+      <h3>احترافية <span class="badge">الأكثر طلباً</span></h3>
+      <p>عدة صفحات + تصميم كامل</p>
+      <div class="price">199 دينار</div>
+    </div>
+    <div class="card">
+      <h3>متكاملة</h3>
+      <p>موقع + تسويق + دعم</p>
+      <div class="price">299 دينار</div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST -->
+<div class="section container">
+  <h2 class="title">لماذا نحن؟</h2>
+  <p>✔ تنفيذ سريع خلال 48 ساعة</p>
+  <p>✔ تصميم يجذب العملاء</p>
+  <p>✔ خبرة في مشاريع المطاعم والشركات</p>
+</div>
+
+<!-- CTA -->
+<div class="cta">
+  <h2>جاهز تبدأ؟</h2>
+  <p>تواصل معنا الآن واحصل على موقع احترافي خلال أيام</p>
+  <a href="https://wa.me/962XXXXXXXXX" class="btn">تواصل عبر واتساب</a>
+</div>
+
+<footer>
+  © 2026 Madrera - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
